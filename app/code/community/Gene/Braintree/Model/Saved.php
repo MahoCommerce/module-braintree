@@ -12,7 +12,7 @@ class Gene_Braintree_Model_Saved extends Mage_Core_Model_Abstract
     public const SAVED_CREDITCARD_ID = 2;
 
     /**
-     * @var bool|array
+     * @var array|false
      */
     protected $_savedAccounts = false;
 

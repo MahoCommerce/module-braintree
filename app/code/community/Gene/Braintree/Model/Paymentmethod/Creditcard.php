@@ -283,7 +283,7 @@ class Gene_Braintree_Model_Paymentmethod_Creditcard extends Gene_Braintree_Model
             // Don't send device data if using the admin
             $authStore = Mage::app()->getStore();
             if ($authStore && $authStore->isAdmin()) {
-                $deviceData = null;
+                $deviceData = false;
             } else {
                 $deviceData = $this->getInfoInstance()->getAdditionalInformation('device_data');
             }
